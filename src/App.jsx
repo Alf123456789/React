@@ -2,8 +2,8 @@ import { useState, useEffect } from 'react'
 import './App.css'
 
 function App() {
-  // Inserisci la TUA chiave API qui ↓
-  const API_KEY = 'LA_TUA_CHIAVE_API_QUI'
+  9m84FqaiKZzyRD6JStol3lecW4fD0ENJnMLNWvuNiaiMEoqcrZCon4UN
+  const API_KEY = '9m84FqaiKZzyRD6JStol3lecW4fD0ENJnMLNWvuNiaiMEoqcrZCon4UN_QU'
   const [images, setImages] = useState([])
   const [selectedImageIndex, setSelectedImageIndex] = useState(0)
   const [searchQuery, setSearchQuery] = useState('nature')
